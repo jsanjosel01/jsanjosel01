@@ -34,7 +34,7 @@ I enjoy working across the entire stack—from crafting responsive, pixel-perfec
 ### 📫 Let's connect!
 
 If you'd like to get in touch, have a project proposal, or just want to chat about code, design, and photography, feel free to reach out:
-* **🌐 Portfolio: [yulsportafolio.vercel.app](https://yulsportafolio.vercel.app/)
+* **🌐 Portfolio:** [yulsportafolio.vercel.app](https://yulsportafolio.vercel.app/)
 * **📧 Email:** [juliasjl30@gmail.com](mailto:juliasjl30@gmail.com)  
 * **💼 LinkedIn:** [linkedin.com/in/jsanjosel](https://www.linkedin.com/in/jsanjosel)
 * **☕ Support my work:** [buymeacoffee.com/jsanjosel](https://buymeacoffee.com/jsanjosel)
